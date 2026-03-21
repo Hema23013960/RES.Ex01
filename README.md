@@ -40,14 +40,17 @@ Electrons (negatively charged) are knocked loose from their atoms as they are ex
 The photon can pass straight through the silicon — this (generally) happens for lower energy photons. The photon can reflect off the surface. The photon can be absorbed by the silicon if the photon energy is higher than the silicon band gap value. This generates an electron-hole pair and sometimes heat depending on the band structure.  
 
 ## Simulation Diagram:
+<img width="1369" height="468" alt="Screenshot 2026-03-21 165048" src="https://github.com/user-attachments/assets/293a3bac-d36d-40c9-acb4-69a92e91cf03" />
 
 
 ## Tabulation:
 
 | S.No | Short Circuit Current, Isc(A) | Open Circuit Voltage, Voc(V) | Solar Current, Ipv(A) | Solar Voltage, Vpv(V) | Solar Power, Ppv(W) |
 |------|------------------------------|-----------------------------|----------------------|----------------------|--------------------|
-|   1  |                              |                             |                      |                      |                    |
+| ---- | ------- | ------- | ------- | ------- | ------- |
+| 1    | 2.2     | 10      | 2.1     | 2       | 4.2     |
 
+          
 ## Procedure:
 
 1. Open MATLAB  
@@ -73,6 +76,10 @@ The photon can pass straight through the silicon — this (generally) happens fo
 
 
 ## OUTPUT WAVEFORM:
+<img width="1690" height="845" alt="Screenshot 2026-03-21 165141" src="https://github.com/user-attachments/assets/5ce9b204-8e7c-4ebc-aa1a-b7dcc39b0260" />
+<img width="1653" height="848" alt="Screenshot 2026-03-21 165242" src="https://github.com/user-attachments/assets/4da10bef-c375-4f6a-bd7b-9b9c1834a803" />
+
+
  
 
  <img width="1900" height="883" alt="Screenshot 2026-03-18 153902" src="https://github.com/user-attachments/assets/3d6a04df-f82e-432e-acb4-f513494cec31" />
